@@ -1,0 +1,62 @@
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+
+    background-image: url("forest.jpg");
+    background-size: cover;
+    background-position: center;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.login-box{
+    width:300px;
+    padding:30px;
+
+    background: rgba(255,255,255,0.3);
+    border-radius:10px;
+
+    backdrop-filter: blur(10px);
+
+    text-align:center;
+}
+
+.login-box h2{
+    margin-bottom:20px;
+}
+
+.input-box{
+    margin-bottom:15px;
+}
+
+.input-box input{
+    width:100%;
+    padding:10px;
+    border:none;
+    border-bottom:1px solid black;
+    background:transparent;
+}
+
+.options{
+    display:flex;
+    justify-content:space-between;
+    font-size:12px;
+    margin-bottom:15px;
+}
+
+button{
+    width:100%;
+    padding:10px;
+    background:#0b2c3d;
+    color:white;
+    border:none;
+    border-radius:5px;
+}
+
+.register{
+    font-size:12px;
+    margin-top:10px;
+}
